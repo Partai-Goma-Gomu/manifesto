@@ -1,6 +1,4 @@
-# **MANIFESTO PARTAI GOMU GOMA**
-
-**Partai Gerakan Otonomi, Mufakat, dan Gotong Royong Masyarakat**
+# **Manifesto Partai Gerakan Otonomi, Mufakat, dan Gotong Royong Masyarakat**
 
 ---
 
